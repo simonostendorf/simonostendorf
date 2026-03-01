@@ -1,7 +1,7 @@
 # 💫 About Me:
 
 Hi, I'm Simon.
-I am studying computer science (M. Sc.) at the University of Applied Sciences in Aachen and working as a cloud engineer at CANCOM Managed Services GmbH.
+I have studied computer science (M. Sc.) at the University of Applied Sciences in Aachen and am working as a devops and cloud engineer at @StackmeisterGmbH.
 
 I am interested mainly in Kubernetes and DevOps and I like the idea of IaC (Infrastructure as Code).
 
