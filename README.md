@@ -1,53 +1,59 @@
 <!-- cv:begin -->
+<!-- Generated from ostendorf-cloud/cv. Edit the data there, not this block. -->
 
 # 💫 About Me
 
-Hi, I'm Simon.
-I have studied computer science (M. Sc.) at the University of Applied Sciences in Aachen and am working as a devops and cloud engineer at @StackmeisterGmbH.
-
-I am interested mainly in Kubernetes and DevOps and I like the idea of IaC (Infrastructure as Code).
-
 ## 🌐 Socials
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/simonostendorf)
+[![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ostendorf-cloud) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/simonostendorf)
 
 ## 💻 Tech Stack
 
-![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Rancher](https://img.shields.io/badge/rancher-%230075A8.svg?style=for-the-badge&logo=rancher&logoColor=white)
+**DevOps and Cloud**
 
-![Go](https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![Microservices](https://img.shields.io/badge/Microservices-%23555555.svg?style=for-the-badge) ![Helm](https://img.shields.io/badge/Helm-%230F1689.svg?style=for-the-badge&logo=helm&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-%23EE0000.svg?style=for-the-badge&logo=ansible&logoColor=white) ![CI/CD](https://img.shields.io/badge/CI%2FCD-%23555555.svg?style=for-the-badge) ![Docker](https://img.shields.io/badge/Docker-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white) ![Cluster API](https://img.shields.io/badge/Cluster%20API-%23555555.svg?style=for-the-badge) ![DevOps](https://img.shields.io/badge/DevOps-%23555555.svg?style=for-the-badge) ![GitOps](https://img.shields.io/badge/GitOps-%23555555.svg?style=for-the-badge) ![Infrastructure as code (IaC)](https://img.shields.io/badge/Infrastructure%20as%20code%20%28IaC%29-%23555555.svg?style=for-the-badge) ![Kubernetes](https://img.shields.io/badge/Kubernetes-%23326CE5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Rancher](https://img.shields.io/badge/Rancher-%230075A8.svg?style=for-the-badge&logo=rancher&logoColor=white) ![OpenStack](https://img.shields.io/badge/OpenStack-%23ED1944.svg?style=for-the-badge&logo=openstack&logoColor=white) ![OpenTofu and Terraform](https://img.shields.io/badge/OpenTofu%20and%20Terraform-%23FFDA18.svg?style=for-the-badge&logo=opentofu&logoColor=black) ![Kolla-Ansible](https://img.shields.io/badge/Kolla--Ansible-%23555555.svg?style=for-the-badge) ![OpenStack Magnum](https://img.shields.io/badge/OpenStack%20Magnum-%23555555.svg?style=for-the-badge) ![Harbor](https://img.shields.io/badge/Harbor-%2360B932.svg?style=for-the-badge&logo=harbor&logoColor=white) ![Flux](https://img.shields.io/badge/Flux-%235468FF.svg?style=for-the-badge&logo=flux&logoColor=white) ![Cloud migration](https://img.shields.io/badge/Cloud%20migration-%23555555.svg?style=for-the-badge) ![Cloud architecture](https://img.shields.io/badge/Cloud%20architecture-%23555555.svg?style=for-the-badge) ![Docker Compose](https://img.shields.io/badge/Docker%20Compose-%232496ED.svg?style=for-the-badge&logo=docker&logoColor=white) ![Multi-architecture container images (Buildx)](https://img.shields.io/badge/Multi--architecture%20container%20images%20%28Buildx%29-%23555555.svg?style=for-the-badge) ![Kubernetes Gateway API](https://img.shields.io/badge/Kubernetes%20Gateway%20API-%23555555.svg?style=for-the-badge) ![Cilium](https://img.shields.io/badge/Cilium-%23F8C517.svg?style=for-the-badge&logo=cilium&logoColor=black) ![cert-manager](https://img.shields.io/badge/cert--manager-%23555555.svg?style=for-the-badge) ![External Secrets Operator](https://img.shields.io/badge/External%20Secrets%20Operator-%23555555.svg?style=for-the-badge) ![KubeVirt](https://img.shields.io/badge/KubeVirt-%23555555.svg?style=for-the-badge) ![Cloudflare](https://img.shields.io/badge/Cloudflare-%23F38020.svg?style=for-the-badge&logo=cloudflare&logoColor=white)
 
-![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+**Platforms and Operating Systems**
 
-![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![Proxmox](https://img.shields.io/badge/Proxmox-%23E57000.svg?style=for-the-badge&logo=proxmox&logoColor=white) ![IT infrastructure management](https://img.shields.io/badge/IT%20infrastructure%20management-%23555555.svg?style=for-the-badge) ![Linux system administration](https://img.shields.io/badge/Linux%20system%20administration-%23555555.svg?style=for-the-badge) ![Linux](https://img.shields.io/badge/Linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black) ![VMware vSphere](https://img.shields.io/badge/VMware%20vSphere-%23607078.svg?style=for-the-badge&logo=vmware&logoColor=white) ![Ceph](https://img.shields.io/badge/Ceph-%23EF5C55.svg?style=for-the-badge&logo=ceph&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%234169E1.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Talos Linux](https://img.shields.io/badge/Talos%20Linux-%23555555.svg?style=for-the-badge) ![Longhorn](https://img.shields.io/badge/Longhorn-%23555555.svg?style=for-the-badge) ![Valkey and Redis](https://img.shields.io/badge/Valkey%20and%20Redis-%23555555.svg?style=for-the-badge)
 
-![Hetzner](https://img.shields.io/badge/Hetzner-%23D50C2D.svg?style=for-the-badge&logo=Hetzner&logoColor=white)
-![OpenStack](https://img.shields.io/badge/Openstack-%23f01742.svg?style=for-the-badge&logo=openstack&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white)
+**Programming**
+
+![Web development](https://img.shields.io/badge/Web%20development-%23555555.svg?style=for-the-badge) ![Bash](https://img.shields.io/badge/Bash-%234EAA25.svg?style=for-the-badge&logo=gnubash&logoColor=white) ![Go](https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white) ![Python](https://img.shields.io/badge/Python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white) ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-%23555555.svg?style=for-the-badge) ![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-%234FC08D.svg?style=for-the-badge&logo=vuedotjs&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-%233178C6.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-%2306B6D4.svg?style=for-the-badge&logo=tailwindcss&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Vue Router](https://img.shields.io/badge/Vue%20Router-%23555555.svg?style=for-the-badge) ![Internationalisation (vue-i18n)](https://img.shields.io/badge/Internationalisation%20%28vue--i18n%29-%23555555.svg?style=for-the-badge) ![Web accessibility (WCAG)](https://img.shields.io/badge/Web%20accessibility%20%28WCAG%29-%23555555.svg?style=for-the-badge) ![Node.js and pnpm](https://img.shields.io/badge/Node.js%20and%20pnpm-%23555555.svg?style=for-the-badge) ![REST APIs and web services](https://img.shields.io/badge/REST%20APIs%20and%20web%20services-%23555555.svg?style=for-the-badge)
+
+**Security**
+
+![Information security management (ISMS)](https://img.shields.io/badge/Information%20security%20management%20%28ISMS%29-%23555555.svg?style=for-the-badge) ![Information security](https://img.shields.io/badge/Information%20security-%23555555.svg?style=for-the-badge) ![ISO 27001](https://img.shields.io/badge/ISO%2027001-%23555555.svg?style=for-the-badge) ![HashiCorp Vault](https://img.shields.io/badge/HashiCorp%20Vault-%23555555.svg?style=for-the-badge) ![OIDC](https://img.shields.io/badge/OIDC-%23555555.svg?style=for-the-badge) ![Keycloak](https://img.shields.io/badge/Keycloak-%234D4D4D.svg?style=for-the-badge&logo=keycloak&logoColor=white) ![Supply chain security (pinned action digests, CodeQL)](https://img.shields.io/badge/Supply%20chain%20security%20%28pinned%20action%20digests%2C%20CodeQL%29-%23555555.svg?style=for-the-badge) ![Secret scanning (gitleaks)](https://img.shields.io/badge/Secret%20scanning%20%28gitleaks%29-%23555555.svg?style=for-the-badge) ![Web application security (CSP, HSTS, CSRF)](https://img.shields.io/badge/Web%20application%20security%20%28CSP%2C%20HSTS%2C%20CSRF%29-%23555555.svg?style=for-the-badge) ![OpenBao](https://img.shields.io/badge/OpenBao-%23555555.svg?style=for-the-badge) ![System hardening](https://img.shields.io/badge/System%20hardening-%23555555.svg?style=for-the-badge)
+
+**Tools**
+
+![GitLab](https://img.shields.io/badge/GitLab-%23FC6D26.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![YAML](https://img.shields.io/badge/YAML-%23CB171E.svg?style=for-the-badge&logo=yaml&logoColor=white) ![Git](https://img.shields.io/badge/Git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white) ![JSON](https://img.shields.io/badge/JSON-%23000000.svg?style=for-the-badge&logo=json&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-%23E6522C.svg?style=for-the-badge&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white) ![Loki](https://img.shields.io/badge/Loki-%23555555.svg?style=for-the-badge) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-%232088FF.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Renovate](https://img.shields.io/badge/Renovate-%23308BD0.svg?style=for-the-badge&logo=renovate&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-%236E9F18.svg?style=for-the-badge&logo=vitest&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-%232EAD33.svg?style=for-the-badge&logo=playwright&logoColor=white) ![Taskfile (go-task)](https://img.shields.io/badge/Taskfile%20%28go--task%29-%23555555.svg?style=for-the-badge) ![mise](https://img.shields.io/badge/mise-%23555555.svg?style=for-the-badge) ![golangci-lint](https://img.shields.io/badge/golangci--lint-%23555555.svg?style=for-the-badge) ![GoReleaser](https://img.shields.io/badge/GoReleaser-%23555555.svg?style=for-the-badge) ![Linters for infrastructure code (actionlint, yamllint, hadolint, ShellCheck, kubeconform)](https://img.shields.io/badge/Linters%20for%20infrastructure%20code%20%28actionlint%2C%20yamllint%2C%20hadolint%2C%20ShellCheck%2C%20kubeconform%29-%23555555.svg?style=for-the-badge) ![ESLint and Prettier](https://img.shields.io/badge/ESLint%20and%20Prettier-%234B32C3.svg?style=for-the-badge&logo=eslint&logoColor=white) ![sqlc and dbmate migrations](https://img.shields.io/badge/sqlc%20and%20dbmate%20migrations-%23555555.svg?style=for-the-badge) ![AI coding agents (Claude Code, AGENTS.md)](https://img.shields.io/badge/AI%20coding%20agents%20%28Claude%20Code%2C%20AGENTS.md%29-%23555555.svg?style=for-the-badge)
+
+**Methods and Foundations**
+
+![Interdisciplinary collaboration](https://img.shields.io/badge/Interdisciplinary%20collaboration-%23555555.svg?style=for-the-badge) ![Graph theory](https://img.shields.io/badge/Graph%20theory-%23555555.svg?style=for-the-badge) ![Computer science](https://img.shields.io/badge/Computer%20science-%23555555.svg?style=for-the-badge) ![Mathematics](https://img.shields.io/badge/Mathematics-%23555555.svg?style=for-the-badge) ![Conventional Commits and Semantic Versioning](https://img.shields.io/badge/Conventional%20Commits%20and%20Semantic%20Versioning-%23555555.svg?style=for-the-badge) ![Release automation](https://img.shields.io/badge/Release%20automation-%23555555.svg?style=for-the-badge) ![Architecture decision records (ADR)](https://img.shields.io/badge/Architecture%20decision%20records%20%28ADR%29-%23555555.svg?style=for-the-badge) ![Technical documentation](https://img.shields.io/badge/Technical%20documentation-%23555555.svg?style=for-the-badge) ![Open source maintenance](https://img.shields.io/badge/Open%20source%20maintenance-%23555555.svg?style=for-the-badge) ![Test automation](https://img.shields.io/badge/Test%20automation-%23555555.svg?style=for-the-badge) ![Teaching and tutoring](https://img.shields.io/badge/Teaching%20and%20tutoring-%23555555.svg?style=for-the-badge)
+
+## 🚀 Projects
+
+- [ostendorf-cloud/cv](https://github.com/ostendorf-cloud/cv): The one source for this CV: a CLI that validates and renders it, and a service that serves it.
+- [ostendorf-cloud/govue](https://github.com/ostendorf-cloud/govue): A library for web applications with a Go backend and a Vue frontend: an HTTP server layer with timeouts, security headers, health endpoints, sessions, OIDC login, CSRF protection, rate limiting and Prometheus metrics, plus a Vue package with components and a design token contract.
+- [ostendorf-cloud/release-me](https://github.com/ostendorf-cloud/release-me): Release automation for repositories that merge with merge commits: one changelog entry per pull request, versions from Conventional Commits, a release pull request, a tag and a release.
+- [ostendorf-cloud/gitcd](https://github.com/ostendorf-cloud/gitcd): Clones repositories into a predictable path layout, applies a git identity profile per remote and jumps to any of them from the shell.
+- [ostendorf-cloud/skills](https://github.com/ostendorf-cloud/skills): Rules, skills, hooks and settings for coding agents, Claude Code first, then every agent that reads AGENTS.md.
+- [ostendorf-cloud/workflows](https://github.com/ostendorf-cloud/workflows): Shared, reusable GitHub Actions workflows for the ostendorf-cloud organisation.
+- [ostendorf-cloud/qarr](https://github.com/ostendorf-cloud/qarr): QR codes with your own content, colours and logo, generated in your browser.
+- [ostendorf-cloud/burnlink](https://github.com/ostendorf-cloud/burnlink): One time secret sharing: the browser encrypts, the server hands the secret out exactly once and never sees a key.
+- [ostendorf-cloud/wishlist](https://github.com/ostendorf-cloud/wishlist): Shared wish lists with reservations the owner never sees. A Go service with a Vue 3 single page application on govue.
+- [ostendorf-cloud/calbridge](https://github.com/ostendorf-cloud/calbridge): Selective calendar mirroring across Google Calendar, Microsoft 365 and iCloud, one detail level per sync edge.
+- [ostendorf-cloud/solobill](https://github.com/ostendorf-cloud/solobill): Accounting for a sole trader: offers, invoices, expenses, EÜR and the numbers for Elster. A Go API and a Vue application on govue, backed by Postgres, under construction.
+- [ostendorf-cloud/homebrew-tap](https://github.com/ostendorf-cloud/homebrew-tap): Homebrew formulae for ostendorf-cloud tools.
+- [ostendorf-cloud/ostendorf.dev](https://github.com/ostendorf-cloud/ostendorf.dev): The developer site of Simon Ostendorf: projects, skills and contact. A Go service with a Vue 3 application on govue.
+- [ostendorf-cloud/ostendorf.tech](https://github.com/ostendorf-cloud/ostendorf.tech): The business website of Simon Ostendorf Veranstaltungstechnik: German and English, light and dark themed, prerendered at build time.
+- [ostendorf-cloud/simon-ostendorf.de](https://github.com/ostendorf-cloud/simon-ostendorf.de): The personal hub of Simon Ostendorf: the way to development or event technology, plus the CV.
 
 ## 📊 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=simonostendorf&theme=material-palenight&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=simonostendorf&theme=material-palenight&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=simonostendorf&theme=material-palenight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-### 🔝 Top Contributed Repo
-
-![](https://github-contributor-stats.vercel.app/api?username=simonostendorf&limit=5&theme=material-palenight&combine_all_yearly_contributions=true)
-
----
-[![](https://visitcount.itsvg.in/api?id=simonostendorf&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Inspired from https://gprm.itsvg.in -->
-
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=simonostendorf&theme=material-palenight&hide_border=false&include_all_commits=true&count_private=true)
+![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=simonostendorf&theme=material-palenight&hide_border=false)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=simonostendorf&theme=material-palenight&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 <!-- cv:end -->
